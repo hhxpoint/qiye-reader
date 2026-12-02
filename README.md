@@ -357,6 +357,15 @@ PDF 不是结构化文档，双栏、表格、旋转文字和重叠文本都可�
 - 不为了“更好看”而改变原文页码、图表内容或人工校订。
 - 导出和存储改动必须保留取消、失败和大小限制。
 
+<!-- project-chart:start -->
+
+## Project Composition
+
+<a href="assets/project-composition.svg"><img src="assets/project-composition.svg" alt="File type composition of hhxpoint/qiye-reader" width="100%"></a>
+
+<sub>346 files by type · snapshot 2026-12-02</sub>
+<!-- project-chart:end -->
+
 ## 许可与致谢
 
 原创应用代码采用 [MIT License](LICENSE)。第三方组件、字体、模型和运行资源保留各自许可：
